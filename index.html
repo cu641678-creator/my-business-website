@@ -11,13 +11,16 @@
     <nav>
     <h2>TAVORYN DIGITAL</h2>
     <div>
-        <a href="#">Home</a>
-        <a href="#">About</a>
-        <a href="#">Services</a>
-        <a href="#">Contact</a>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Our Promises</a>
     </div>
 </nav>
-<section class="hero">
+<section class="hero" id="home">
     <h1>Websites That Build Your Digital Presence</h1>
     <p>We design and develop modern digital experiences that help businesses grow, connect and stand out online.</p>
     <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get Started</button>
@@ -52,12 +55,12 @@ document.getElementById("contactForm").addEventListener("submit", function(e) {
 });
 </script>
 
-<section class="about">
+<section class="about" id="about">>
     <h2>About Us</h2>
     <p>TAVORYN DIGITAL creates modern, responsive and user-friendly websites for individuals, startups and businesses. We focus on clean design, smooth experiences and helping brands build a strong online presence.</p>
 </section>
 
-<section class="services">
+<section class="services" id="services">
     <h2>Our Services</h2>
 
     <div class="service-container">
@@ -78,14 +81,89 @@ document.getElementById("contactForm").addEventListener("submit", function(e) {
     </div>
 </section>
 <footer>
+    <section class="testimonials" id="testimonials">
+    <h2>Our Promises</h2>
+    <p>Our promise to every client is quality, creativity and reliability.</p>
+
+    <div class="testimonial-container">
+        <div class="testimonial-card">
+            <h3>Quality First</h3>
+            <p>We focus on clean design and carefully tested websites.</p>
+        </div>
+
+        <div class="testimonial-card">
+            <h3>Client Focus</h3>
+            <p>We listen to your requirements and build around your goals.</p>
+        </div>
+
+        <div class="testimonial-card">
+            <h3>Reliable Support</h3>
+            <p>We aim to provide clear communication throughout each project.</p>
+        </div>
+    </div>
+</section>
     <h2>TAVORYN DIGITAL</h2>
     <p>© 2026 TAVORYN DIGITAL. All Rights Reserved.</p>
     <p>Designed with ❤️ by Us</p>
-    <p>Email: contact@example.com</p>
+    <p>Email: <a href="mailto:cu641678@gmail.com">cu641678@gmail.com</a></p>
 </footer>
 </body>
 </html>
-<footer>
+
+    <section class="pricing" id="pricing">
+    <h2>Our Pricing</h2>
+    <p>Simple and transparent pricing for your digital needs.</p>
+
+    <div class="pricing-container">
+        <div class="pricing-card">
+            <h3>Basic Website</h3>
+            <h2>₹2,999</h2>
+            <p>Perfect for personal portfolios.</p>
+            <p>Responsive Design</p>
+            <p>Up to 3 Pages</p>
+        </div>
+
+        <div class="pricing-card featured">
+            <h3>Business Website</h3>
+            <h2>₹5,999</h2>
+            <p>For growing businesses.</p>
+            <p>Responsive Design</p>
+            <p>Up to 5 Pages</p>
+        </div>
+
+        <div class="pricing-card">
+            <h3>Premium Website</h3>
+            <h2>₹9,999</h2>
+            <p>For advanced website needs.</p>
+            <p>Custom Design</p>
+            <p>Up to 8 Pages</p>
+        </div>
+    </div>
+</section>
+<section class="portfolio" id="portfolio">
+    <h2>Our Projects</h2>
+    <p>Explore some of our creative web design concepts.</p>
+
+    <div class="portfolio-container">
+        <div class="portfolio-card">
+            <h3>Business Website</h3>
+            <p>A modern website concept for local businesses.</p>
+            <span>HTML • CSS • JavaScript</span>
+        </div>
+
+        <div class="portfolio-card">
+            <h3>Personal Portfolio</h3>
+            <p>A clean portfolio concept for professionals.</p>
+            <span>HTML • CSS • JavaScript</span>
+        </div>
+
+        <div class="portfolio-card">
+            <h3>Landing Page</h3>
+            <p>A stylish landing page concept for startups.</p>
+            <span>HTML • CSS • JavaScript</span>
+        </div>
+    </div>
+</section>
     <h2>TAVORYN DIGITAL</h2>
     <p>Building Digital Experiences That Matter.</p>
 
